@@ -16,8 +16,8 @@ internal sealed class UpdateInfo
 
 internal static class UpdateSupport
 {
-    internal const string CurrentVersion = "1.1.0";
-    internal const string Repository = "zym-1129/zammad-team";
+    internal const string CurrentVersion = "1.1.1";
+    internal const string Repository = "zym-1129/django-team-tickets";
 
     private static Dictionary<string, object> ReadJson(string url)
     {
