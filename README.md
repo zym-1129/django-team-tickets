@@ -1,6 +1,6 @@
-# 小组工单系统
+# 基于 Django 的小组工单系统
 
-三人小组使用 Python 和 Django 独立开发的轻量开源工单系统，采用 [MIT 许可证](LICENSE)。用户提出问题，处理人员接单、沟通并记录结果，用户最后评价。
+三人小组独立开发的开源工单系统，采用 [MIT 许可证](LICENSE)。成员通过浏览器在同一台主机上协作，按工单编号跟踪提单、接单、改派、回复、处理结果和评价。Windows 启动器内置运行环境，支持本机使用和多人共享。
 
 **F01～F14 已实现，可在本机运行测试。** 包括登录、三角色权限、提单、查询、回复、状态、接单与改派、分类、优先级、截图、统计、用户管理和评价。实际验收范围见[开发计划与验收](docs/开发计划与验收.md)。
 
@@ -8,10 +8,12 @@
 
 完整工单系统、Windows 便携启动器与停服提交防护统一在 `main` 主分支提供。新成员直接 clone 默认主分支即可使用。
 
+**已经下载过旧版？** 仓库已更名。旧版启动器需要[手动更新一次](docs/更新与版本.md#仓库更名后首次更新)，原有工单和截图保留在主机的数据目录中。
+
 ## 新电脑双击运行（Windows 10/11 64 位）
 
 ```powershell
-git clone https://github.com/zym-1129/zammad-team.git
+git clone https://github.com/zym-1129/django-team-tickets.git
 ```
 
 打开得到的文件夹，双击 **小组工单.exe**，点击 **启动本机服务**。首次自动释放内置环境、创建数据库与账号，成功后自动打开浏览器。**不需要另装 Python、数据库或依赖，也不需要先运行 setup.cmd。** 不要只复制 exe，保留整个仓库；下载源码 ZIP 时先全部解压。
@@ -38,7 +40,7 @@ Python 与依赖已封装在 `runtime/windows-x64.zip`，首次释放到工具�
 要编辑、调试 Python 代码，再安装 Python 3.14 和 Git，按[环境安装说明](docs/技术选型与环境安装.md)执行：
 
 ```powershell
-Set-Location zammad-team
+Set-Location django-team-tickets
 .\setup.cmd --demo
 .\start.cmd
 ```
